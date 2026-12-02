@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Alex 
 
-<!--
-**Axre03/Axre03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante avanzado de la **Tecnicatura en Programación** en la **UNAHUR** (Argentina), construyendo proyectos prácticos para ganar experiencia y dar mis primeros pasos en el sector
 
-Here are some ideas to get you started:
+Me gusta entender cómo funcionan las cosas por debajo, automatizar tareas que me sirven en el día a día y aprender haciendo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tecnologías y herramientas
+* **Lenguajes:** Python *(en formación)*
+* **Bases de datos:** SQL, modelado relacional
+* **Herramientas:** Git, GitHub, VSCode
+
+---
+
+###  En qué estoy trabajando ahora
+* Mejorando mis proyectos personales y practicando consumo de APIs y manejo de datos en Python.
